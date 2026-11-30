@@ -1,10 +1,18 @@
-# OverTheWire - Bandit Journal
+<!-- ============ BANNER ============ -->
+<div align="center">
 
-## About
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=60&pause=1200&color=007BFF&center=true&vCenter=true&&height=300&width=1500&lines=%24+OverTheWire+-+Bandit+Journal;" 
+    alt="Typing SVG" />
+</a>
+
+</div>
+
+## `> About`
 
 This repository contains documentation of my level by level steps and things I learnt while undertaking OverTheWire’s Bandit wargame, covering Linux basics, SSH, and command-line skills.
 
-## Skills
+## `> Skills`
 
 | Skill                                         |
 |-----------------------------------------------|
@@ -12,7 +20,7 @@ This repository contains documentation of my level by level steps and things I l
 | Networking Basics |
 | Command Line |
 
-## Tools
+## `> Tools`
 
 <div>
     <img src="https://img.shields.io/badge/-Kali_Linux-557C94?&style=for-the-badge&logo=kalilinux&logoColor=white" />
