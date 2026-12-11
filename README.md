@@ -10,7 +10,7 @@
 
 ## `> About`
 
-This repository contains documentation of my level by level steps and things I learnt while undertaking OverTheWire’s Bandit wargame as part of the SANCS Cyber Talent Accelerator Program, covering Linux basics, SSH, and command-line skills.
+This repository contains documentation of my level by level steps and things I learnt while undertaking OverTheWire’s Bandit wargame as part of the **SANCS Cyber Talent Accelerator Program**, covering Linux basics, SSH, and command-line skills.
 
 ## `> Skills`
 
